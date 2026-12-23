@@ -1,0 +1,14 @@
+# Frontend framework
+streamlit==1.61.1
+
+# Data handling
+pandas==3.0.5
+numpy==2.5.1
+
+# Data visualization
+matplotlib==3.11.1
+seaborn==0.13.2
+wordcloud==1.9.6
+
+# API communication
+requests
